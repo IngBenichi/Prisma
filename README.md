@@ -2,6 +2,20 @@
 
 Juego arcade roguelite original para macOS, hecho en Swift con SpriteKit. Todos los gráficos, efectos de sonido y la música se generan por código: no usa archivos externos.
 
+![Menú principal de Prisma](docs/menu.jpg)
+
+## Capturas
+
+| En plena partida | Subida de nivel |
+|---|---|
+| ![Partida: el dash deja una estela de ecos que explotan](docs/game.jpg) | ![Elección de mejoras, con dos cartas épicas](docs/levelup.jpg) |
+| El dash deja una estela de **ecos** que explotan detrás tuyo. | Elegís 1 de 3 mejoras; las doradas son **épicas** y valen doble. |
+
+| Fin de la partida | Taller |
+|---|---|
+| ![Pantalla de fin de partida con récord y fragmentos](docs/over.jpg) | ![Taller de mejoras permanentes](docs/shop.jpg) |
+| Puntaje, récord, estadísticas y fragmentos ganados. | Con los fragmentos comprás mejoras permanentes. |
+
 ## Descargar y jugar
 
 1. Bajá `Prisma-macOS.zip` desde la sección **Releases** (o desde la carpeta `dist/`).

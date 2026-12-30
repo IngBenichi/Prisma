@@ -744,6 +744,9 @@ final class GameScene: SKScene {
     func showShop() {
         state = .shop
         clearOverlay()
+        hud.isHidden = true
+        player.isHidden = true
+        clearWorld()
         titleLogo("TALLER", size: 80, y: 300)
         let sh = label("◆ \(Save.shards) fragmentos", 26, C.gold)
         sh.position = CGPoint(x: 0, y: 232)
